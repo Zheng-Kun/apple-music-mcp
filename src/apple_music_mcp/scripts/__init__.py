@@ -1,0 +1,1 @@
+"""Packaged JXA bridge resources."""
